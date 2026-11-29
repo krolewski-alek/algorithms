@@ -23,3 +23,10 @@ int main(){
     }
     cout << wynik;
 }
+
+
+// Basically, the algorithm checks each digit of the binary number.
+// If the digit is 1, we add the corresponding power of two
+// based on its position to the result, but if the digit is 0,
+// we simply skip it.
+// We then move on to the next digit until all digits have been checked.
